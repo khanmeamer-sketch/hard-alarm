@@ -5,6 +5,9 @@ on:
     branches: [ "main" ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build-android:
     runs-on: ubuntu-latest
@@ -71,3 +74,17 @@ jobs:
         with:
           name: hard-alarm-release-aab
           path: build/app/outputs/bundle/release/app-release.aab
+
+      - name: Publish public GitHub Release with direct APK & AAB links
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.0
+          name: Hard Alarm v1.0.0
+          body: |
+            Direct public download for **Hard Alarm** (No Snooze, Max Volume Lock, Hold-to-Stop, Continuous Vibration).
+            - **Android Phone:** Download `app-release.apk` and tap to install.
+            - **App Stores:** Use `app-release.aab` (Google Play / Indus / PhonePe Appstore).
+          make_latest: "true"
+          files: |
+            build/app/outputs/flutter-apk/app-release.apk
+            build/app/outputs/bundle/release/app-release.aab
