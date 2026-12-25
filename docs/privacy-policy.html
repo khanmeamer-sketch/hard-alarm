@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Hard Alarm</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0B0D12;
+      color: #EAECEF;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      line-height: 1.6;
+    }
+    h1, h2 { color: #FF6A00; }
+    a { color: #FF9F43; }
+    .card {
+      background: #151922;
+      border: 1px solid #252B38;
+      border-radius: 16px;
+      padding: 24px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — Hard Alarm</h1>
+  <p><strong>Effective Date:</strong> December 25, 2026</p>
+
+  <div class="card">
+    <h2>1. No Personal Data Collection</h2>
+    <p><strong>Hard Alarm</strong> operates entirely offline on your device. We do <strong>not</strong> collect, store, transmit, sell, or share any personal information, location data, contacts, audio recordings, or usage analytics.</p>
+
+    <h2>2. Local Alarm Storage</h2>
+    <p>All alarms, labels, repeat schedules, and strict mode preferences you create are stored locally on your device using Android's private app storage (SharedPreferences). Uninstalling the app permanently deletes this data.</p>
+
+    <h2>3. Device Permissions Used</h2>
+    <ul>
+      <li><strong>Exact Alarms (<code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code>):</strong> Required to trigger alarms at the exact minute you choose.</li>
+      <li><strong>Notifications &amp; Full-Screen Intent:</strong> Required to show ringing alarm alerts on the lock screen.</li>
+      <li><strong>Foreground Service (Media Playback) &amp; Wake Lock:</strong> Required so the alarm rings reliably even when the screen is off or the app is closed.</li>
+      <li><strong>Vibrate &amp; Modify Audio Settings:</strong> Required to vibrate your phone and raise alarm volume when "Force Max Loud Volume" is enabled.</li>
+      <li><strong>Run at Startup (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Required to reschedule your alarms after your phone restarts.</li>
+      <li><strong>Ignore Battery Optimizations (optional):</strong> Helps prevent Android battery saver from silencing your alarm.</li>
+    </ul>
+
+    <h2>4. Third-Party Services &amp; Ads</h2>
+    <p>Hard Alarm does not integrate third-party advertising SDKs, analytics trackers, or cloud databases.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>Because we collect no personal data from anyone, the app does not knowingly collect information from children under 13.</p>
+
+    <h2>6. Contact</h2>
+    <p>If you have questions about this Privacy Policy, you can open an issue on our <a href="https://github.com/khanmeamer-sketch/hard-alarm">GitHub repository</a>.</p>
+  </div>
+</body>
+</html>
